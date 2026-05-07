@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+
+# Runtime artifacts
+*.log
+server.log
+tunnel.log
+
+# Environment / secrets
+.env
+.env.local
+
+# OS
+.DS_Store
+
+# Third-party reference (shallow clone of github.com/rblank9/cross-claude-mcp,
+# kept locally as design reference; not vendored into this repo)
+cross-claude-mcp/
